@@ -1,3 +1,4 @@
+import embedLogo from '../assets/images/embed_software_logo.svg';
 import launchpadLogo from '../assets/images/launchpadbuild_logo.jpeg';
 import bitwiseLogo from '../assets/images/bitwise_ltd_logo.jpeg';
 
@@ -15,15 +16,25 @@ export type Experience = {
   points: string[];
 };
 
-export const launchpadStart = new Date(2025, 10, 1);
+export const currentRoleStart = new Date(2026, 8, 1);
 
 export const experience: Experience[] = [
+  {
+    company: 'Embed Software Limited',
+    logo: embedLogo,
+    location: 'Kirkcaldy, United Kingdom',
+    roles: [
+      { title: 'Software Engineer', period: 'Sep 2026 to Present' },
+    ],
+    points: [],
+  },
   {
     company: 'Launchpad Build',
     logo: launchpadLogo,
     location: 'Edinburgh, United Kingdom',
+    duration: '10 mos',
     roles: [
-      { title: 'Software Engineer', period: 'Nov 2025 to Present' },
+      { title: 'Software Engineer', period: 'Nov 2025 to Sep 2026 · 10 mos' },
     ],
     points: [
       'Contributed to core product development in a fast-paced robotics startup, building features across the full stack.',

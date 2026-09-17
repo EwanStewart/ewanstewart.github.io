@@ -12,13 +12,13 @@ import github from '../assets/images/github.png';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faPhone, faEnvelope, faArrowRight } from '@fortawesome/free-solid-svg-icons';
 
-import { experience, launchpadStart } from '../data/experience';
+import { experience, currentRoleStart } from '../data/experience';
 import { monthsBetween, formatDuration } from '../utils/duration';
 
 const PROJECTS_URL = `${process.env.PUBLIC_URL || ''}/?data=projects`;
 
 const Portfolio: React.FC = () => {
-  const launchpadDuration = formatDuration(monthsBetween(launchpadStart, new Date()));
+  const currentDuration = formatDuration(monthsBetween(currentRoleStart, new Date()));
 
   return (
     <>
@@ -75,7 +75,7 @@ const Portfolio: React.FC = () => {
 
           <div className="experience-list">
             {experience.map((item) => {
-              const duration = item.duration ?? launchpadDuration;
+              const duration = item.duration ?? currentDuration;
               return (
                 <article className="experience-item" key={item.company}>
                   <div className="experience-logo">
