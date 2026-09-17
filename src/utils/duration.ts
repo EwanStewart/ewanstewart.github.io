@@ -8,5 +8,5 @@ export const formatDuration = (months: number): string => {
   const parts: string[] = [];
   if (yrs > 0) parts.push(`${yrs} yr${yrs === 1 ? '' : 's'}`);
   if (mos > 0) parts.push(`${mos} mo${mos === 1 ? '' : 's'}`);
-  return parts.length ? parts.join(' ') : '0 mos';
+  return parts.length ? parts.join(' ') : '1 mo';
 };
